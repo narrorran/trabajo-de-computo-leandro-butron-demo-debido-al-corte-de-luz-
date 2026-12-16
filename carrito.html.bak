@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title>CARRITO - BBC</title>
+    <link rel="stylesheet" href="estilos.css">
+  </head>
+  <body><span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+    <div id="encabezado">
+      <h1 id="BBC"><span style="font-family: Helvetica,Arial,sans-serif;">BBC</span></h1>
+      <p id="BEYOND"><span style="font-family: Helvetica,Arial,sans-serif;">BIG
+          BLACK COMPUTER</span></p>
+    </div>
+    <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+    <table id="menu">
+      <tbody>
+        <tr>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="index.html">INICIO</a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="tienda.html">TIENDA</a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="carrito.html">CARRITO</a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="ingresar.html">INGRESAR</a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="nosotros.html">NOSOTROS</a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="contacto.html">CONTACTO</a></span></td>
+        </tr>
+      </tbody>
+    </table>
+    <span style="font-family: Helvetica,Arial,sans-serif;"> <br>
+    </span>
+    <h2><span style="font-family: Helvetica,Arial,sans-serif;">MI CARRITO</span></h2>
+    <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+    <table id="productos" style="width:876px; margin:auto;">
+      <tbody>
+        <tr>
+          <th><span style="font-family: Helvetica,Arial,sans-serif;">PRODUCTO</span></th>
+          <th><span style="font-family: Helvetica,Arial,sans-serif;">PRECIO</span></th>
+          <th><span style="font-family: Helvetica,Arial,sans-serif;">ELIMINAR</span></th>
+        </tr>
+      </tbody>
+    </table>
+    <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+    <h3 id="total"><span style="font-family: Helvetica,Arial,sans-serif;">TOTAL:
+        S/ 0.00</span></h3>
+    <span style="font-family: Helvetica,Arial,sans-serif;"> <button onclick="vaciar()">VACIAR
+        CARRITO</button> </span>
+    <p> <span style="font-family: Helvetica,Arial,sans-serif;"><a href="tienda.html">VOLVER
+          A LA TIENDA</a></span> </p>
+    <span style="font-family: Helvetica,Arial,sans-serif;"> <button onclick="pagar()">CONTINUAR
+        AL PAGO</button> <br>
+      <br>
+    </span>
+    <p><span style="font-family: Helvetica,Arial,sans-serif;"> <br>
+      </span></p>
+    <p><span style="font-family: Helvetica,Arial,sans-serif;"></span><br>
+    </p>
+    <p><br>
+    </p>
+    <p><br>
+    </p>
+    <p><br>
+    </p>
+    <p><br>
+    </p>
+    <p><br>
+    </p>
+    <p><br>
+    </p>
+    <p><br>
+    </p>
+    <p><br>
+    </p>
+    <p><br>
+    </p>
+    <p><br>
+      <span style="font-family: Helvetica,Arial,sans-serif;"> </span> </p>
+    <footer>
+      <h2><span style="font-family: Helvetica,Arial,sans-serif;">BBC - BIG BLACK
+          COMPUTER</span></h2>
+      <p><span style="font-family: Helvetica,Arial,sans-serif;">La tecnología
+          que impulsa tu potencial.</span></p>
+      <p><span style="font-family: Helvetica,Arial,sans-serif;">Ilo, Moquegua -
+          Perú</span></p>
+      <p><span style="font-family: Helvetica,Arial,sans-serif;">© 2026 BBC.
+          Todos los derechos reservados.</span></p>
+    </footer>
+    <span style="font-family: Helvetica,Arial,sans-serif;">
+      <script>
+
+        function obtenerStock() {
+
+            let stock = JSON.parse(localStorage.getItem("bbcStock"));
+
+            if (!stock) {
+                stock = {
+                    pantalla: 5,
+                    mouse: 10,
+                    impresora: 3
+                };
+
+                localStorage.setItem("bbcStock", JSON.stringify(stock));
+            }
+
+            return stock;
+        }
+
+
+        function mostrar() {
+
+            let carrito = JSON.parse(localStorage.getItem("bbcCarrito")) || [];
+
+            let tabla = document.getElementById("productos");
+
+            let total = 0;
+
+            tabla.innerHTML = `
+                <tr>
+                    <th>PRODUCTO</th>
+                    <th>PRECIO</th>
+                    <th>ELIMINAR</th>
+                </tr>
+            `;
+
+            carrito.forEach(function(producto, i) {
+
+                total += producto.precio;
+
+                tabla.innerHTML += `
+                    <tr>
+                        <td>${producto.nombre}</td>
+                        <td>S/ ${producto.precio.toFixed(2)}</td>
+                        <td>
+                            <button onclick="eliminar(${i})">
+                                QUITAR
+                            </button>
+                        </td>
+                    </tr>
+                `;
+
+            });
+
+            document.getElementById("total").innerHTML =
+                "TOTAL: S/ " + total.toFixed(2);
+
+        }
+
+
+        function eliminar(i) {
+
+            let carrito = JSON.parse(localStorage.getItem("bbcCarrito")) || [];
+
+            let stock = obtenerStock();
+
+            let producto = carrito[i];
+
+            if (producto.id && stock[producto.id] !== undefined) {
+                stock[producto.id]++;
+            }
+
+            carrito.splice(i, 1);
+
+            localStorage.setItem("bbcStock", JSON.stringify(stock));
+
+            localStorage.setItem("bbcCarrito", JSON.stringify(carrito));
+
+            mostrar();
+
+        }
+
+
+        function vaciar() {
+
+            let carrito = JSON.parse(localStorage.getItem("bbcCarrito")) || [];
+
+            let stock = obtenerStock();
+
+            carrito.forEach(function(producto) {
+
+                if (producto.id && stock[producto.id] !== undefined) {
+                    stock[producto.id]++;
+                }
+
+            });
+
+            localStorage.setItem("bbcStock", JSON.stringify(stock));
+
+            localStorage.removeItem("bbcCarrito");
+
+            mostrar();
+
+            alert("Carrito vaciado. El stock ha sido restaurado.");
+
+        }
+
+
+        function pagar() {
+
+            let carrito = JSON.parse(localStorage.getItem("bbcCarrito")) || [];
+
+            if (carrito.length === 0) {
+
+                alert("Tu carrito está vacío.");
+
+            } else {
+
+                window.location.href = "pago.html";
+
+            }
+
+        }
+
+
+        mostrar();
+
+    </script> </span>
+  </body>
+</html>

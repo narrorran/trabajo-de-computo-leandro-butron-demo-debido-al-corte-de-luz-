@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title>NOSOTROS</title>
+    <link rel="stylesheet" href="estilos.css">
+  </head>
+  <body> <span style="font-family: Helvetica,Arial,sans-serif;"><!-- LOGO --> </span>
+    <div id="encabezado">
+      <h1 id="BBC"><span style="font-family: Helvetica,Arial,sans-serif;">BBC</span></h1>
+      <p id="BEYOND"><span style="font-family: Helvetica,Arial,sans-serif;">BIG
+          BLACK COMPUTER</span></p>
+    </div>
+    <span style="font-family: Helvetica,Arial,sans-serif;">
+      <!-- MENU --> </span>
+    <table id="menu">
+      <tbody>
+        <tr>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="index.html">INICIO</a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="tienda.html">TIENDA</a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="carrito.html">CARRITO</a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="ingresar.html">INGRESAR</a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="nosotros.html">NOSOTROS</a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="contacto.html">CONTACTO</a></span></td>
+        </tr>
+      </tbody>
+    </table>
+    <span style="font-family: Helvetica,Arial,sans-serif;"> <br>
+    </span>
+    <h2><span style="font-family: Helvetica,Arial,sans-serif;">SOBRE NOSOTROS</span></h2>
+    <span style="font-family: Helvetica,Arial,sans-serif;"> <br>
+      <!-- HISTORIA --> </span>
+    <table style="width:850px; margin:auto;" border="1">
+      <tbody>
+        <tr>
+          <td style="padding:20px;">
+            <h2><span style="font-family: Helvetica,Arial,sans-serif;">¿QUIÉNES
+                SOMOS?</span></h2>
+            <p><span style="font-family: Helvetica,Arial,sans-serif;"> BBC (BIG
+                BLACK COMPUTER) es una tienda dedicada a la venta de
+                componentes, equipos y accesorios tecnológicos. Nuestro objetivo
+                es reunir diferentes productos informáticos en un solo lugar. <br>
+              </span></p>
+            <p><span style="font-family: Helvetica,Arial,sans-serif;"><img src="7b33951e-ba99-45e2-a379-ee1392f5a001.gif"
+                  alt="" style="width: 112px; height: 112px;"></span></p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <span style="font-family: Helvetica,Arial,sans-serif;"> <br>
+      <!-- MISION Y VISION --> </span>
+    <table style="width:850px; margin:auto;" border="1">
+      <tbody>
+        <tr>
+          <td style="width:50%; padding:20px;">
+            <h2><span style="font-family: Helvetica,Arial,sans-serif;">MISIÓN</span></h2>
+            <p><span style="font-family: Helvetica,Arial,sans-serif;"> Ofrecer
+                productos tecnológicos con información clara, precios accesibles
+                y una atención sencilla. </span></p>
+          </td>
+          <td style="width:50%; padding:20px;">
+            <h2><span style="font-family: Helvetica,Arial,sans-serif;">VISIÓN</span></h2>
+            <p><span style="font-family: Helvetica,Arial,sans-serif;"> Ser una
+                tienda reconocida en el sector tecnológico por su variedad de
+                productos y atención al cliente. </span></p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <span style="font-family: Helvetica,Arial,sans-serif;"> <img src="dd8e5606-e976-4c78-9daa-0fbc5574fe84.gif"
+        alt=""><br>
+      <!-- VALORES --> </span>
+    <table style="width:850px; margin:auto;" border="1">
+      <tbody>
+        <tr>
+          <td style="padding:20px;">
+            <h2><span style="font-family: Helvetica,Arial,sans-serif;">VALORES</span></h2>
+            <ul style="text-align:left;">
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Responsabilidad</span></li>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Honestidad</span></li>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Calidad</span></li>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Compromiso</span></li>
+            </ul>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <span style="font-family: Helvetica,Arial,sans-serif;"> <img src="OKW7Q5QHLAVJEXPBMNGDSSKA56L7VNGJ.gif"
+        alt=""><br>
+      <!-- INFORMACION --> </span>
+    <table style="width:850px; margin:auto;" border="1">
+      <tbody>
+        <tr>
+          <td style="padding:20px;">
+            <h2><span style="font-family: Helvetica,Arial,sans-serif;">INFORMACIÓN</span></h2>
+            <p><span style="font-family: Helvetica,Arial,sans-serif;"><strong>Nombre:</strong>
+                BIG BLACK COMPUTER</span></p>
+            <p><span style="font-family: Helvetica,Arial,sans-serif;"><strong>Siglas:</strong>
+                BBC</span></p>
+            <p><span style="font-family: Helvetica,Arial,sans-serif;"><strong>Ubicación:</strong>
+                Ilo, Moquegua - Perú</span></p>
+            <p><span style="font-family: Helvetica,Arial,sans-serif;"><strong>Horario:</strong>
+                Lunes a sábado, 9:00 a. m. - 6:00 p. m.</span></p>
+            <p><span style="font-family: Helvetica,Arial,sans-serif;"><strong>Correo:</strong>
+                narrobutron@gmail.com<br>
+              </span></p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <span style="font-family: Helvetica,Arial,sans-serif;"> <br>
+      <img src="a84c27b7-3b93-4dd5-a18d-caead67c11cd.gif" alt=""><br>
+      <!-- PIE DE PAGINA --> </span>
+    <footer><span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+      <h2><span style="font-family: Helvetica,Arial,sans-serif;">BBC - BIG BLACK
+          COMPUTER</span></h2>
+      <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+      <p><span style="font-family: Helvetica,Arial,sans-serif;">La tecnología
+          que impulsa tu potencial.</span></p>
+      <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+      <p><span style="font-family: Helvetica,Arial,sans-serif;">Ilo, Moquegua -
+          Perú</span></p>
+      <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+      <p><span style="font-family: Helvetica,Arial,sans-serif;">© 2026 BBC.
+          Todos los derechos reservados.</span></p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,41 @@
+<html>
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=windows-1252">
+    <link rel="alternate stylesheet" type="text/css" href="resource://gre-resources/plaintext.css"
+      title="Ajustar líneas largas">
+  </head>
+  <body>
+    <p>* {</p>
+    <p>font-family: Helvetica, Arial, sans-serif;</p>
+    <p>} </p>
+    <p>body {</p>
+    <p>margin: 0;</p>
+    <p>padding: 0;</p>
+    <p>background-color: white;</p>
+    <p>text-align: center;</p>
+    <p>}</p>
+    <p>
+      dl, table {</p>
+    <p>width: 1050px;</p>
+    <p>margin-left: auto;</p>
+    <p>margin-right: auto;</p>
+    <p>}</p>
+    <p>a {</p>
+    <p>color: black;</p>
+    <p>text-decoration: none;</p>
+    <p>}</p>
+    <p>table {</p>
+    <p>border-collapse: collapse;</p>
+    <p> border: 0;</p>
+    <p> margin-left: auto;</p>
+    <p>margin-right: auto;</p>
+    <p>}</p>
+    <p>td, th {</p>
+    <p>border: 0;</p>
+    <p>}</p>
+    <p>#ver {</p>
+    <p>font-size: 0px;</p>
+    <p>
+      }</p>
+  </body>
+</html>

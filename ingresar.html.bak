@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title>INGRESAR</title>
+    <link rel="stylesheet" href="estilos.css">
+  </head>
+  <body> <span style="font-family: Helvetica,Arial,sans-serif;">
+    </span>
+    <div id="encabezado">
+      <h1 id="BBC"><span style="font-family: Helvetica,Arial,sans-serif;">BBC</span></h1>
+      <p id="BEYOND"><span style="font-family: Helvetica,Arial,sans-serif;">BIG
+          BLACK COMPUTER</span></p>
+    </div>
+    <span style="font-family: Helvetica,Arial,sans-serif;">
+    </span>
+    <table id="menu">
+      <tbody>
+        <tr>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="index.html">INICIO</a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="tienda.html">TIENDA</a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="carrito.html">CARRITO</a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="ingresar.html">INGRESAR</a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="nosotros.html">NOSOTROS</a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="contacto.html">CONTACTO</a></span></td>
+        </tr>
+      </tbody>
+    </table>
+    <span style="font-family: Helvetica,Arial,sans-serif;"> <br>
+    </span>
+    <h2><span style="font-family: Helvetica,Arial,sans-serif;">MI CUENTA BBC</span></h2>
+    <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+    <p><span style="font-family: Helvetica,Arial,sans-serif;">Ingresa a tu
+        cuenta o crea una nueva.</span></p>
+    <span style="font-family: Helvetica,Arial,sans-serif;"> <br>
+     </span>
+    <table style="width:450px; margin:auto;" border="1">
+      <tbody>
+        <tr>
+          <td style="padding:20px;">
+            <h3><span style="font-family: Helvetica,Arial,sans-serif;">INICIAR
+                SESIÓN</span></h3>
+            <form onsubmit="iniciarSesion(event)">
+              <p><span style="font-family: Helvetica,Arial,sans-serif;">Correo
+                  electrónico:</span></p>
+              <span style="font-family: Helvetica,Arial,sans-serif;"><input id="correo"
+
+                  placeholder="Ingresa tu correo" required="" type="email"></span>
+              <p><span style="font-family: Helvetica,Arial,sans-serif;">Contraseña:</span></p>
+              <span style="font-family: Helvetica,Arial,sans-serif;"><input id="clave"
+
+                  placeholder="Ingresa tu contraseña" required="" type="password">
+                <br>
+                <br>
+              </span> <span style="font-family: Helvetica,Arial,sans-serif;"><button
+
+                  type="submit">INGRESAR</button></span> </form>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <span style="font-family: Helvetica,Arial,sans-serif;"> <br>
+      <br>
+     </span>
+    <table style="width:450px; margin:auto;" border="1">
+      <tbody>
+        <tr>
+          <td style="padding:20px;">
+            <h3><span style="font-family: Helvetica,Arial,sans-serif;">CREAR UNA
+                CUENTA</span></h3>
+            <form onsubmit="registrar(event)">
+              <p><span style="font-family: Helvetica,Arial,sans-serif;">Nombre
+                  completo:</span></p>
+              <span style="font-family: Helvetica,Arial,sans-serif;"><input id="nombre"
+
+                  placeholder="Tu nombre" required="" type="text"></span>
+              <p><span style="font-family: Helvetica,Arial,sans-serif;">Correo
+                  electrónico:</span></p>
+              <span style="font-family: Helvetica,Arial,sans-serif;"><input id="nuevoCorreo"
+
+                  placeholder="Tu correo" required="" type="email"></span>
+              <p><span style="font-family: Helvetica,Arial,sans-serif;">Contraseña:</span></p>
+              <span style="font-family: Helvetica,Arial,sans-serif;"><input id="nuevaClave"
+
+                  placeholder="Crea una contraseña" minlength="6" required="" type="password">
+                <br>
+                <br>
+              </span> <span style="font-family: Helvetica,Arial,sans-serif;"><button
+
+                  type="submit">REGISTRARME</button></span> </form>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <span style="font-family: Helvetica,Arial,sans-serif;"> <br>
+      <br>
+      </span>
+    <footer><span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+      <h2><span style="font-family: Helvetica,Arial,sans-serif;">BBC - BIG BLACK
+          COMPUTER</span></h2>
+      <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+      <p><span style="font-family: Helvetica,Arial,sans-serif;">La tecnología
+          que impulsa tu potencial.</span></p>
+      <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+      <p><span style="font-family: Helvetica,Arial,sans-serif;">Ilo, Moquegua -
+          Perú</span></p>
+      <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+      <p><span style="font-family: Helvetica,Arial,sans-serif;">© 2026 BBC.
+          Todos los derechos reservados.</span></p>
+    </footer>
+   
+    <script>
+
+        function registrar(event) {
+            event.preventDefault();
+
+            let nombre = document.getElementById("nombre").value;
+            let correo = document.getElementById("nuevoCorreo").value;
+            let clave = document.getElementById("nuevaClave").value;
+
+            let usuario = {
+                nombre: nombre,
+                correo: correo,
+                clave: clave
+            };
+
+            localStorage.setItem("usuario", JSON.stringify(usuario));
+
+            alert("¡Cuenta creada correctamente!");
+
+            document.getElementById("nombre").value = "";
+            document.getElementById("nuevoCorreo").value = "";
+            document.getElementById("nuevaClave").value = "";
+        }
+
+        function iniciarSesion(event) {
+            event.preventDefault();
+
+            let usuario = JSON.parse(localStorage.getItem("usuario"));
+
+            let correo = document.getElementById("correo").value;
+            let clave = document.getElementById("clave").value;
+
+            if (usuario && correo === usuario.correo &&
+                clave === usuario.clave) {
+
+                alert("¡Bienvenido a BBC, " + usuario.nombre + "!");
+
+            } else {
+                alert("Correo o contraseña incorrectos.");
+            }
+        }
+
+    </script>
+  </body>
+</html>

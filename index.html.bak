@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title>INICIO</title>
+    <link rel="stylesheet" href="estilos.css">
+  </head>
+  <body>
+    <!-- LOGO -->
+    <div id="encabezado">
+      <h1 id="BBC"><span style="font-family: Helvetica,Arial,sans-serif;">BBC</span></h1>
+      <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+      <p id="BEYOND"><span style="font-family: Helvetica,Arial,sans-serif;">BIG
+          BLACK COMPUTER</span></p>
+    </div>
+    <!-- MENU -->
+    <table id="menu">
+      <tbody>
+        <tr>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="index.html">INICIO<span
+
+                  style="color: black;"><span style="font-family: serif;"><br>
+                  </span></span></a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="tienda.html">TIENDA<br>
+              </a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="carrito.html">CARRITO</a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="ingresar.html">INGRESAR<br>
+              </a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="nosotros.html">NOSOTROS<br>
+              </a></span></td>
+          <td><span style="font-family: Helvetica,Arial,sans-serif;"><a href="contacto.html">CONTACTO<br>
+              </a></span></td>
+        </tr>
+      </tbody>
+    </table>
+    <br>
+    <!-- PRESENTACION -->
+    <table class="contenido">
+      <tbody>
+        <tr>
+          <td class="texto-principal">
+            <h2><span style="font-family: Helvetica,Arial,sans-serif;">LA
+                TECNOLOGÍA QUE IMPULSA TU POTENCIAL</span></h2>
+            <p><span style="font-family: Helvetica,Arial,sans-serif;">
+                "Encuentra los mejores componentes y equipos para llevar tu
+                experiencia informática al siguiente nivel" </span></p>
+          </td>
+          <td> <img src="c0635d7e-d8bc-42dc-bef8-35c6291d9b58.gif" alt=""> </td>
+        </tr>
+      </tbody>
+    </table>
+    <br>
+    <table class="contenido" style="width: 948px; height: 324px;">
+      <tbody>
+        <tr>
+          <td>
+            <h2><span style="font-family: Helvetica,Arial,sans-serif;">EXPLORA
+                NUESTROS PRODUCTOS</span></h2>
+            <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+            <p><span style="font-family: Helvetica,Arial,sans-serif;"> Encuentra
+                todo lo que necesitas para construir, mejorar y personalizar tu
+                computadora. </span></p>
+            <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+            <ul class="lista">
+              <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Procesadores:
+                  potencia para cada tarea.</span></li>
+              <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Placas
+                  madre: el centro de tu configuración.</span></li>
+              <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Memorias
+                  RAM: velocidad y eficiencia.</span></li>
+              <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Almacenamiento:
+                  espacio y rapidez para tus archivos.</span></li>
+              <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Tarjetas
+                  gráficas: rendimiento visual extraordinario.</span></li>
+              <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+              <li><span style="font-family: Helvetica,Arial,sans-serif;">Fuentes
+                  de poder: energía confiable para tu equipo.</span></li>
+            </ul>
+          </td>
+          <td> <img src="82748f39-4779-4d73-9671-32aba8b82035.gif" alt="Componentes tecnológicos"
+
+              class="imagen-secundaria"> </td>
+        </tr>
+      </tbody>
+    </table>
+    <br>
+    <h2><span style="font-family: Helvetica,Arial,sans-serif;">¿POR QUÉ ELEGIR
+        BBC?</span></h2>
+    <span style="font-family: Helvetica,Arial,sans-serif;"><br>
+    </span>
+    <table class="ventajas" style="color: black; font-family: &quot;Times New Roman&quot;; font-size: medium; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; text-align: start; text-transform: none; word-spacing: 0px; -webkit-text-stroke-width: 0px; white-space: normal; text-decoration-style: initial; text-decoration-color: initial; width: 1010px; height: 102px;">
+      <tbody>
+        <tr>
+          <td>
+            <h3><span style="font-family: Helvetica,Arial,sans-serif;">CALIDAD</span></h3>
+            <p><span style="font-family: Helvetica,Arial,sans-serif;">Productos
+                de marcas reconocidas.</span></p>
+          </td>
+          <td>
+            <h3><span style="font-family: Helvetica,Arial,sans-serif;">VARIEDAD</span></h3>
+            <p><span style="font-family: Helvetica,Arial,sans-serif;">Componentes
+                para diferentes necesidades.</span></p>
+          </td>
+          <td>
+            <h3><span style="font-family: Helvetica,Arial,sans-serif;">INNOVACIÓN</span></h3>
+            <p><span style="font-family: Helvetica,Arial,sans-serif;">Tecnología
+                para llevar tu equipo al siguiente nivel.</span></p>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+    <br class="Apple-interchange-newline">
+    <!-- PIE DE PAGINA -->
+    <footer>
+      <h2><span style="font-family: Helvetica,Arial,sans-serif;"><span style="color: #0e0e0d;">B</span>BC
+          - BIG BLACK COMPUTER</span></h2>
+      <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+      <p><span style="font-family: Helvetica,Arial,sans-serif;">La tecnología
+          que impulsa tu potencial.</span></p>
+      <span style="font-family: Helvetica,Arial,sans-serif;"> </span>
+      <p id="turur"><span style="font-family: Helvetica,Arial,sans-serif;">Ilo,
+          Moquegua - Perú</span><span style="font-family: Helvetica,Arial,sans-serif;">
+          © 2026 BBC. Todos los derechos reservados.</span> </p>
+    </footer>
+    
+  </body>
+</html>
